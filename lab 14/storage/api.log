@@ -1,0 +1,3 @@
+{"time_utc":"2026-11-30T11:12:53Z","level":"error","request_id":"ae87d11956390f6b6f95ba08f191fa8c","method":"GET","route":"\/api\/books","duration_ms":1.21,"event":"api_failure","exception_class":"PDOException"}
+{"time_utc":"2026-11-30T11:15:05Z","level":"error","request_id":"95b77bf1802e69d754a46aa620cb4e39","method":"GET","route":"\/api\/books","duration_ms":17.71,"event":"api_failure","exception_class":"PDOException"}
+{"time_utc":"2026-11-30T11:22:19Z","level":"error","request_id":"829cae2541cb43d4b44f1cdd08d82f17","method":"GET","route":"\/","duration_ms":13.14,"event":"api_failure","exception_class":"PDOException"}
